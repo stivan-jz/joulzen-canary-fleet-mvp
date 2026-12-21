@@ -1,0 +1,13 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "defaultThreadEnvMode": "worktree",
+  "scripts": [
+    {
+      "name": "Decision Console",
+      "command": "echo Open the Joulzen Decision Console",
+      "icon": "configure",
+      "previewUrl": "http://127.0.0.1:8765/",
+      "autoOpenPreview": true
+    }
+  ]
+}

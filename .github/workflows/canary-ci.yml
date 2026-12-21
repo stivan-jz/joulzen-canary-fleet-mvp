@@ -1,0 +1,13 @@
+name: Canary CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  public-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run public feature tests
+        run: python3 -m unittest discover -s tests -v
