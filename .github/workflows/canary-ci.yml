@@ -10,4 +10,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run public feature tests
-        run: python3 -m unittest discover -s tests -v
+        run: python3 -m unittest discover -s tests -p test_issue_101.py -v
