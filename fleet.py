@@ -5,7 +5,7 @@ def normalize_code(value):
     """Turn an operator's vehicle code into its canonical display code."""
     if not isinstance(value, str):
         raise TypeError("code must be text")
-    return value.strip().upper().replace(" ", "-")
+    return "-".join(value.upper().split())
 
 
 def page_codes(records, after=None, limit=2):
